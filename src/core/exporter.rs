@@ -475,3 +475,4 @@ pub fn auto_filename() -> String {
         chrono::Utc::now().format("%Y%m%d_%H%M%S")
     )
 }
+

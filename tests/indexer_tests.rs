@@ -873,3 +873,4 @@ fn test_backward_compatibility_base_path() {
     assert_eq!(disk_info.base_path, "/mnt/OldDisk/Movies");
     assert!(disk_info.paths.is_empty()); // Default empty HashMap
 }
+
